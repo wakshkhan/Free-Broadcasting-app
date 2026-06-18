@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Stream and Score",
+  "description": "Broadcasting live cricket matches with multiple connected camera angles and a real-time scorer scoreboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
